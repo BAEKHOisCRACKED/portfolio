@@ -1,0 +1,265 @@
+{
+  "projects": [
+    {
+      "id": "fps",
+      "title": "UnityMultiplayer FPS",
+      "description": "Approximately 1 year of development in C#, focusing on custom recoil, advanced movement, and real-time multiplayer systems built with Photon.",
+      "shortDescription": "~1 year of development — C#, recoil, movement, multiplayer.",
+      "status": "in progress",
+      "tags": ["Unity", "C#", "Photon", "Networking", "Gameplay"],
+      "media": [
+        {
+          "type": "video",
+          "src": "assets/videos/fps_demo.mp4"
+        },
+        {
+          "type": "image",
+          "src": "assets/screenshots/fps1.png"
+        },
+        {
+          "type": "image",
+          "src": "assets/screenshots/fps2.png"
+        }
+      ],
+      "links": [
+        {
+          "label": "View on GitHub",
+          "url": "https://github.com/yourusername/fps",
+          "target": "_blank"
+        }
+      ]
+    },
+    {
+      "id": "roblox",
+      "title": "Roblox Mod Menu",
+      "description": "Deprecated — this project represents an older system but demonstrates Lua scripting and core mod features, including Fling, Speed, Fly, Infinite Jump, Deleting 3D Objects (Client Side), Loading other menus, kicking, sticking to, spamming messages, and UI toggles and lightweight utilities. Kept for historical reference.",
+      "shortDescription": "Deprecated mod menu (shows Lua scripting & older systems).",
+      "status": "deprecated",
+      "tags": ["Roblox", "Lua", "Scripting", "Deprecated"],
+      "links": [
+        {
+          "label": "GitHub Repo",
+          "url": "https://github.com/BAEKHOisCRACKED/baekhopluhmenu",
+          "target": "_blank"
+        }
+      ]
+    },
+
+    {
+      "id": "video-editing",
+      "title": "Video Editing",
+      "description": "Commission work using CapCut, creating montages, shortform videos, and short films. 1+ year of experience producing trailers and short-form edits for clients.",
+      "shortDescription": "Commission work — CapCut, montages, shortform, short films (1+ year).",
+      "status": "in progress",
+      "tags": ["Video Editing", "CapCut", "Commission", "Montages", "Shortform"],
+      "media": [
+        {
+          "type": "video",
+          "src": "assets/videos/youtubevideo.mp4"
+        }
+      ],
+      "links": [
+        {
+          "label": "Old Youtube Channel",
+          "url": "https://www.youtube.com/@ItzSpooky303/shorts",
+          "target": "_blank"
+        }
+      ]
+    },
+    {
+      "id": "website-design",
+      "title": "Website Design",
+      "description": "Mostly CSS/UI website projects and demos. Some older sites are deprecated and may not include all features; this collection demonstrates layout, responsive design, and UI-focused work.",
+      "shortDescription": "CSS/UI focused website demos (some deprecated).",
+      "demoPassword": "test",
+      "status": "archived",
+      "tags": ["HTML", "CSS", "UI", "Web Design", "Responsive"],
+      "media": [
+        {
+          "type": "video",
+          "src": "assets/videos/OpeningDemo_Website.mp4"
+        },
+        {
+          "type": "video",
+          "src": "assets/videos/BackgroundDemo.mp4"
+        }
+      ],
+      "links": [
+        {
+          "label": "Website Demo",
+          "url": "https://baekhoiscracked.github.io/macunlocked-site/",
+          "target": "_blank"
+        }
+      ]
+    },
+    {
+      "id": "retrobowl",
+      "title": "Retro Bowl College Port",
+      "description": "A port of Retro Bowl tailored for college teams and features, averaging ~5,000 visits per day. Includes roster management, and college-specific gameplay tweaks.",
+      "shortDescription": "Retro Bowl college port — ~5k daily visits.",
+      "status": "live",
+      "tags": ["Game Port", "Web Game", "Analytics", "Backend"],
+      "media": [
+        {
+          "type": "video",
+          "src": "assets/screenshots/retrobowl/20260204-0429-23.9645493.mp4"
+        },
+        {
+          "type": "image",
+          "src": "assets/screenshots/retrobowl/retro-bowl-college-all-real-bowl-game-names-v0-i9v9mw6ak9pb1.jpg"
+        },
+        {
+          "type": "image",
+          "src": "assets/screenshots/retrobowl/images.webp"
+        }
+      ],
+      "links": [
+        {
+          "label": "Play Demo",
+          "url": "https://retro-bowl-college.vercel.app/",
+          "target": "_blank"
+        }
+      ]
+    },
+    {
+      "id": "graphic-design",
+      "title": "Graphic Design / Thumbnails",
+      "description": "Thumbnail and graphic design work for videos and game projects. Includes thumbnails for YouTube/shorts, key art, and banners; used by creators to increase CTR.",
+      "shortDescription": "Thumbnails & graphic assets for videos and games.",
+      "status": "live",
+      "tags": ["Graphic Design", "Thumbnails", "PhotoPea", "Canva"],
+      "media": [
+        {
+          "type": "image",
+          "src": "assets/screenshots/Graphic Design/Red Blue Battle for Commision.png"
+        },
+        {
+          "type": "image",
+          "src": "assets/screenshots/Clothes/3.png"
+        },
+        {
+          "type": "image",
+          "src": "assets/screenshots/Graphic Design/channels4_profile.jpg"
+        },
+        {
+          "type": "image",
+          "src": "assets/screenshots/Graphic Design/Screenshot 2026-02-03 213422.png"
+        },
+        {
+          "type": "image",
+          "src": "assets/screenshots/Graphic Design/Screenshot 2026-02-03 213440.png"
+        }
+      ]
+    },
+    {
+      "id": "roblox-clothing",
+      "title": "Roblox Clothing Designer",
+      "description": "Commission work designing clothing templates and textures for Roblox avatars. Includes custom designs, pattern creation, and texture optimization for in-game assets.",
+      "shortDescription": "Custom Roblox clothing design & textures.",
+      "status": "in progress",
+      "tags": ["Roblox", "Clothing Design", "Texturing", "Commission"],
+      "links": [
+        {
+          "label": "Roblox Profile",
+          "url": "https://www.roblox.com/users/3752080858",
+          "target": "_blank"
+        }
+      ],
+      "media": [
+        {
+          "type": "image",
+          "src": "assets/screenshots/Clothes/3.png"
+        },
+        {
+          "type": "image",
+          "src": "assets/screenshots/Clothes/4.png"
+        },
+        {
+          "type": "image",
+          "src": "assets/screenshots/Clothes/1.png"
+        },
+        {
+          "type": "image",
+          "src": "assets/screenshots/Clothes/2.png"
+        }
+      ]
+    },
+    {
+      "id": "roblox-3d-ugc",
+      "title": "Roblox 3D UGC",
+      "description": "User Generated Content (3D UGC) creation for Roblox. Designing and modeling custom accessories, gear, and cosmetic items for the Roblox marketplace.",
+      "shortDescription": "3D UGC models for Roblox marketplace.",
+      "status": "in progress",
+      "tags": ["Roblox", "3D Modeling", "UGC", "Blender", "Commission"],
+      "links": [
+        {
+          "label": "Roblox Profile",
+          "url": "https://www.roblox.com/users/3752080858",
+          "target": "_blank"
+        }
+      ],
+      "media": [
+        {
+          "type": "image",
+          "src": "assets/screenshots/UGC/1.png"
+        },
+        {
+          "type": "image",
+          "src": "assets/screenshots/UGC/2.png"
+        },
+        {
+          "type": "image",
+          "src": "assets/screenshots/UGC/3.png"
+        },
+        {
+          "type": "image",
+          "src": "assets/screenshots/UGC/4.png"
+        },
+                {
+          "type": "image",
+          "src": "assets/screenshots/UGC/5.png"
+        },
+        {
+          "type": "image",
+          "src": "assets/screenshots/UGC/6.png"
+        },
+        {
+          "type": "image",
+          "src": "assets/screenshots/UGC/7.png"
+        },
+        {
+          "type": "image",
+          "src": "assets/screenshots/UGC/8.png"
+        },
+                {
+          "type": "image",
+          "src": "assets/screenshots/UGC/9.png"
+        },
+        {
+          "type": "image",
+          "src": "assets/screenshots/UGC/10.png"
+        },
+        {
+          "type": "image",
+          "src": "assets/screenshots/UGC/11.png"
+        },
+        {
+          "type": "image",
+          "src": "assets/screenshots/UGC/12.png"
+        },
+                {
+          "type": "image",
+          "src": "assets/screenshots/UGC/13.png"
+        },
+        {
+          "type": "image",
+          "src": "assets/screenshots/UGC/14.png"
+        },
+        {
+          "type": "image",
+          "src": "assets/screenshots/UGC/15.png"
+        }
+      ]
+    }
+  ]
+} 
