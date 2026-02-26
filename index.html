@@ -9,7 +9,7 @@
 </head>
 <body>
 
-<a href="hire.html" class="hire-button" onclick="triggerPageOut(event)">Commission / Hire</a>
+<a href="hire.html" class="hire-button" onclick="triggerMoneyPinata(event)">Commission / Hire</a>
 
 <!-- Background Video -->
 <video autoplay muted loop id="bg-video" playsinline>
@@ -22,7 +22,13 @@
   <div class="hero-content">
     <h1 class="hero-title">Baekho Lunsford</h1>
     <p class="hero-subtitle">Game Developer • Video Editor • Website Designer</p>
-    <button class="cta-button" onclick="scrollToProjects()">View Projects</button>
+    <p class="hero-filter-text">What are you looking for?</p>
+    <div class="hero-buttons">
+      <a href="roblox.html" class="filter-button" onclick="triggerPageOut(event)">Roblox Stuff</a>
+      <a href="gamedev.html" class="filter-button" onclick="triggerPageOut(event)">Game &amp; Web Development</a>
+      <a href="all.html" class="filter-button" onclick="triggerPageOut(event)">See All Projects</a>
+    </div>
+    <div class="down-arrow" id="down-arrow">↓</div>
   </div>
 </section>
 

@@ -5,12 +5,28 @@ const projectPanel = document.getElementById("project-panel");
 const panelDetails = document.getElementById("panel-details");
 const projectsGrid = document.getElementById("projects-grid");
 
+// filter state (determined by the page)
+let currentFilter = null;
+// simple svg placeholder as data URI for cards without media
+const placeholderImage = "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI0MDAiIGhlaWdodD0iMzAwIj48cmVjdCB3aWR0aD0iMTAwJSIgaGVpZ2h0PSIxMDAlIiBmaWxsPSIjNDQ0Ii8+PHRleHQgeD0iNTAlIiB5PSI1MCUiIGRvbWluYW50LWJhc2VsaW5lPSJtaWRkbGUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiNjY2MiIGZvbnQtc2l6ZT0iMjQiPk5vIEltYWdlPC90ZXh0Pjwvc3ZnPg==";
+
 // ==================== INITIALIZATION ====================
 
 document.addEventListener("DOMContentLoaded", async () => {
+  // determine if this page wants to filter the list
+  currentFilter = document.body.dataset.filter || "all";
+
   await loadProjects();
   renderProjectCards();
-  
+
+  // if we're on a filtered page, show a helpful notification
+  if (currentFilter && currentFilter !== "all") {
+    let msg = "";
+    if (currentFilter === "roblox") msg = "🎮 Showing Roblox projects";
+    else if (currentFilter === "gameweb") msg = "🎯 Showing game/web development projects";
+    showNotification(msg, 4000);
+  }
+
   // Add scroll listener for notification
   let hasScrolled = false;
   window.addEventListener("scroll", () => {
@@ -31,6 +47,16 @@ document.addEventListener("DOMContentLoaded", async () => {
         }, 400);
       }
     });
+  }
+
+  // handle back-link clicks in case inline handler is missing
+  document.querySelectorAll('.back-link').forEach(el => el.addEventListener('click', triggerPageOut));
+
+  // arrow button scrolls to projects and also scrolls on hover
+  const arrow = document.getElementById('down-arrow');
+  if (arrow) {
+    arrow.addEventListener('click', scrollToProjects);
+    arrow.addEventListener('mouseenter', () => scrollToProjects());
   }
 });
 
@@ -54,7 +80,24 @@ async function loadProjects() {
 function renderProjectCards() {
   projectsGrid.innerHTML = "";
 
-  projectsData.forEach((project) => {
+  // apply filtering if requested
+  const visibleProjects = projectsData.filter((project) => {
+    if (!currentFilter || currentFilter === "all") return true;
+    if (currentFilter === "roblox") {
+      return project.tags && project.tags.some(t => t.toLowerCase() === "roblox");
+    }
+    if (currentFilter === "gameweb") {
+      return project.tags && project.tags.some(t => /game|web/i.test(t));
+    }
+    return true;
+  });
+
+  if (visibleProjects.length === 0) {
+    projectsGrid.innerHTML = '<p class="no-projects">No projects found for this category.</p>';
+    return;
+  }
+
+  visibleProjects.forEach((project) => {
     const card = document.createElement("div");
     card.className = "project-card";
     card.onclick = () => openProjectPanel(project);
@@ -67,6 +110,11 @@ function renderProjectCards() {
         const src = firstImage.src;
         thumbnail = `<img class="project-card-thumbnail" src="${src}" alt="${project.title}">`;
       }
+    }
+
+    // fall back to placeholder if no thumbnail found
+    if (!thumbnail) {
+      thumbnail = `<img class="project-card-thumbnail" src="${placeholderImage}" alt="No image available">`;
     }
 
     card.innerHTML = `
@@ -312,6 +360,64 @@ function triggerPageOut(event) {
   
   return false;
 }
+
+// ==================== MONEY PINATA ANIMATION ====================
+
+function triggerMoneyPinata(event) {
+  event.preventDefault();
+  event.stopPropagation();
+  
+  const url = event.currentTarget.getAttribute('href') || 'hire.html';
+  const moneyEmojis = ['💰', '💵', '💴', '💶', '💷'];
+  
+  // Create 20-30 money emojis
+  const count = 20 + Math.floor(Math.random() * 11);
+  for (let i = 0; i < count; i++) {
+    const money = document.createElement('div');
+    money.textContent = moneyEmojis[Math.floor(Math.random() * moneyEmojis.length)];
+    money.style.cssText = `
+      position: fixed;
+      left: ${Math.random() * window.innerWidth}px;
+      top: -50px;
+      font-size: ${20 + Math.random() * 30}px;
+      opacity: 1;
+      pointer-events: none;
+      z-index: 1000;
+      animation: moneyFall ${2 + Math.random() * 1}s ease-in forwards;
+    `;
+    document.body.appendChild(money);
+    
+    // Remove after animation completes
+    setTimeout(() => money.remove(), (2 + Math.random() * 1) * 1000);
+  }
+  
+  // Trigger page transition after a short delay
+  setTimeout(() => {
+    document.body.style.animation = "pageOut 0.5s cubic-bezier(0.23, 1, 0.320, 1) forwards";
+    setTimeout(() => {
+      window.location.href = url;
+    }, 500);
+  }, 300);
+  
+  return false;
+}
+
+// ==================== MONEY FALL ANIMATION KEYFRAMES ====================
+
+const style = document.createElement('style');
+style.textContent = `
+  @keyframes moneyFall {
+    0% {
+      transform: translateY(0) rotate(0deg);
+      opacity: 1;
+    }
+    100% {
+      transform: translateY(${window.innerHeight + 100}px) rotate(360deg);
+      opacity: 0;
+    }
+  }
+`;
+document.head.appendChild(style);
 
 // ==================== INITIALIZE AUTO-CLOSE NOTIFICATION ====================
 

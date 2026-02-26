@@ -131,7 +131,7 @@
       "media": [
         {
           "type": "image",
-          "src": "assets/screenshots/Graphic Design/Red Blue Battle for Commision.png"
+          "src": "assets/screenshots/Graphic Design/pipikiwi.png"
         },
         {
           "type": "image",
@@ -260,6 +260,104 @@
           "src": "assets/screenshots/UGC/15.png"
         }
       ]
+    },
+    {
+      "id": "roblox-building",
+      "title": "Roblox Building & Level Design",
+      "description": "Showcasing expertise in building and map design for Roblox. Projects include a detailed café built from scratch with custom architecture and interior design, as well as a complete map for a brainrot avalanche game with dynamic terrain and environmental storytelling.",
+      "shortDescription": "Custom builds — café design & avalanche map.",
+      "status": "in progress",
+      "tags": ["Roblox", "Building", "Level Design", "Architecture"],
+      "media": [
+        {
+          "type": "video",
+          "src": "assets/screenshots/robloxBuilds/cafevid.mp4"
+        },
+        {
+          "type": "image",
+          "src": "assets/screenshots/robloxBuilds/1.png"
+        },
+        {
+          "type": "image",
+          "src": "assets/screenshots/robloxBuilds/2.png"
+        },
+        {
+          "type": "image",
+          "src": "assets/screenshots/robloxBuilds/3.png"
+        },
+                {
+          "type": "image",
+          "src": "assets/screenshots/robloxBuilds/4.png"
+        },
+        {
+          "type": "image",
+          "src": "assets/screenshots/robloxBuilds/5.png"
+        },
+        {
+          "type": "image",
+          "src": "assets/screenshots/robloxBuilds/6.png"
+        },
+        {
+          "type": "image",
+          "src": "assets/screenshots/robloxBuilds/7.png"
+        },
+        {
+          "type": "image",
+          "src": "assets/screenshots/robloxBuilds/8.png"
+        }
+      ]
+    },
+    {
+      "id": "roblox-ui",
+      "title": "Roblox UI/UX Design",
+      "description": "Custom user interface and user experience design for Roblox games. Features polished GUI layouts, intuitive navigation systems, and visually appealing menus designed for optimal player engagement and usability.",
+      "shortDescription": "Custom GUI and interface design.",
+      "status": "in progress",
+      "tags": ["Roblox", "UI/UX", "GUI", "Design"],
+      "media": [
+        {
+          "type": "image",
+          "src": "assets/screenshots/robloxUI/1.png"
+        },
+        {
+          "type": "image",
+          "src": "assets/screenshots/robloxUI/2.png"
+        }
+      ]
+    },
+    {
+      "id": "roblox-brainrot-avalanche",
+      "title": "Roblox Brainrot Avalanche Game",
+      "description": "A fully-featured Roblox game built from the ground up featuring dynamic gameplay mechanics. Includes client-side visual effects, fling mechanics for interactive gameplay, wave-based spawning system with percentage-based spawn chances, random brainrot character spawning, and precise velocity control for physics-based object movement. Demonstrates both gameplay programming and technical optimization.",
+      "shortDescription": "Brainrot avalanche game — waves, physics, effects.",
+      "status": "in progress",
+      "tags": ["Roblox", "Lua", "Game Development", "Gameplay", "Physics"],
+      "links": [
+        {
+          "label": "Roblox Profile",
+          "url": "https://www.roblox.com/users/3752080858",
+          "target": "_blank"
+        }
+      ],
+      "media": [
+        {
+          "type": "video",
+          "src": "assets/screenshots/robloxCoding/VID.mp4"
+        },
+        {
+          "type": "video",
+          "src": "assets/screenshots/robloxCoding/VID2.mp4"
+        },
+                {
+          "type": "image",
+          "src": "assets/screenshots/robloxCoding/1.png"
+        },
+                {
+          "type": "image",
+          "src": "assets/screenshots/robloxCoding/2.png"
+        }
+      ]
+      
     }
   ]
 } 

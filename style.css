@@ -190,11 +190,48 @@ body {
   text-decoration: none; 
   font-weight: 600;
   transition: all 0.3s ease;
+  cursor: pointer;
 }
 
 .back-link:hover {
   color: #88e0ff;
   transform: translateX(-4px);
+}
+
+/* Bottom navigation buttons */
+.nav-buttons-bottom {
+  position: fixed;
+  bottom: 20px;
+  left: 20px;
+  z-index: 99;
+  display: flex;
+  gap: 10px;
+}
+
+.nav-button {
+  background: rgba(100, 150, 255, 0.15);
+  border: 1px solid rgba(100, 150, 255, 0.3);
+  color: #e5e5e5;
+  padding: 10px 16px;
+  border-radius: 8px;
+  font-size: 0.9rem;
+  font-weight: 500;
+  cursor: pointer;
+  text-decoration: none;
+  transition: all 0.3s ease;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.nav-button:hover {
+  background: rgba(100, 150, 255, 0.25);
+  border-color: rgba(100, 150, 255, 0.5);
+  transform: translateY(-2px);
+}
+
+.nav-button:active {
+  transform: translateY(0);
 }
 
 .hire-header h1 {
@@ -228,6 +265,27 @@ body {
 @media (max-width: 480px) {
   .project-status { font-size: 0.78rem; padding: 5px 8px; }
   .hire-button { padding: 8px 10px; left: 12px; top: 12px; }
+}
+
+/* down arrow cue under hero */
+.down-arrow {
+  margin-top: 30px;
+  font-size: 2.2rem;
+  color: #a0aac0;
+  cursor: pointer;
+  animation: bounce 2s infinite;
+  opacity: 0.8;
+  transition: transform 0.2s, opacity 0.2s;
+}
+
+.down-arrow:hover {
+  transform: translateY(4px);
+  opacity: 1;
+}
+
+@keyframes bounce {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(10px); }
 }
 
 .hero::after {
@@ -295,6 +353,53 @@ body {
   letter-spacing: 0.5px;
 }
 
+/* new filter prompt under the hero subtitle */
+.hero-filter-text {
+  margin-top: 20px;
+  font-size: 1.1rem;
+  color: #a0aac0;
+}
+
+.hero-buttons {
+  margin-top: 20px;
+  display: flex;
+  gap: 16px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.filter-button {
+  position: relative;
+  background: rgba(100, 150, 255, 0.1);
+  border: 1px solid rgba(100, 150, 255, 0.3);
+  color: #e5e5e5;
+  padding: 12px 24px;
+  border-radius: 50px;
+  font-size: 0.95rem;
+  font-weight: 500;
+  cursor: pointer;
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  transition: all 0.3s ease;
+}
+
+.filter-button::after {
+  content: '→';
+  margin-left: 8px;
+  transition: transform 0.3s ease, margin-left 0.3s ease;
+}
+
+.filter-button:hover::after {
+  transform: translateX(4px);
+}
+
+.filter-button:active {
+  transform: translateY(2px);
+}
+
 .cta-button {
   background: rgba(100, 150, 255, 0.1);
   border: 1.5px solid rgba(100, 150, 255, 0.3);
@@ -343,6 +448,14 @@ body {
 }
 
 /* ==================== MASONRY GRID ==================== */
+
+/* message shown when no projects match a filter */
+.no-projects {
+  color: #a0aac0;
+  font-size: 1.1rem;
+  text-align: center;
+  padding: 60px 20px;
+}
 
 .projects-grid {
   display: grid;

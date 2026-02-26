@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>All Projects - Baekho Lunsford</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body data-filter="all">
+
+<a href="hire.html" class="hire-button" onclick="triggerMoneyPinata(event)">Commission / Hire</a>
+<div class="nav-buttons-bottom">
+  <button class="nav-button" onclick="window.location.href='index.html'">← Home</button>
+</div>
+
+<!-- Background Video -->
+<video autoplay muted loop id="bg-video" playsinline>
+  <source src="assets/videos/background.mp4" type="video/mp4">
+</video>
+<div class="bg-overlay"></div>
+
+<!-- Hero / Heading for filter page -->
+<section class="hero">
+  <div class="hero-content">
+    <h1 class="hero-title">All Projects</h1>
+    <p class="hero-subtitle">Browse every project I've worked on</p>
+    <div class="down-arrow" id="down-arrow">↓</div>
+  </div>
+</section>
+
+<!-- Projects Section -->
+<section class="projects-section" id="projects-section">
+  <div class="section-container">
+    <h2 class="section-title">Everything</h2>
+    <div class="projects-grid" id="projects-grid">
+      <!-- Projects loaded dynamically from JSON -->
+    </div>
+  </div>
+</section>
+
+<!-- Project Detail Slide-In Panel -->
+<div class="project-panel" id="project-panel">
+  <div class="panel-overlay" onclick="closeProjectPanel()"></div>
+  <div class="panel-content">
+    <button class="panel-close" onclick="closeProjectPanel()">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <line x1="18" y1="6" x2="6" y2="18"></line>
+        <line x1="6" y1="6" x2="18" y2="18"></line>
+      </svg>
+    </button>
+    <div class="panel-scroll">
+      <div id="panel-details"></div>
+    </div>
+  </div>
+</div>
+
+<!-- Notification -->
+<div class="notification" id="notification">
+  <span>✨ Thanks for visiting!</span>
+  <button class="notification-close" onclick="closeNotification()">&times;</button>
+</div>
+
+<!-- Footer -->
+<footer class="footer">
+  <p>&copy; 2025 Baekho Lunsford. All rights reserved.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
